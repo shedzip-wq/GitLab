@@ -1,0 +1,21 @@
+/*
+  Name: Garvin Stewart
+  Date: 12/13/2026
+  Assignment: CSD 380 - Shared Code Repository Git Exercise
+  Purpose: Basic styles for the team GitLab index page.
+*/
+
+/* Page background and base typography */
+body {
+  background-color: #f4f6f8;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 2rem;
+}
+
+/* Quote block styling */
+blockquote {
+  border-left: 4px solid #2b6cb0;
+  background-color: #ffffff;
+  padding: 0.5rem 1rem;
+  font-style: italic;
+}
